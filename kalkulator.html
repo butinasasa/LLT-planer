@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>LLT Planner – Kalkulator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+          tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  tamna: '#1E3A3A',
+                  teal: '#3D7A70',
+                  sage: '#8DB9A8',
+                  svijetla: '#F7FAF8'
+                },
+                fontFamily: {
+                  sans: ['Inter', 'sans-serif']
+                }}}}
+    </script>
+
+</head>
+<body class="font-sans bg-svijetla text-tamna">
+    <header class="bg-tamna text-svijetla">
+        <div class="header flex items-center justify-between max-w-5xl mx-auto px-6 py-4">
+        <img class="logo h-8 w-8" src="slike/llt_planner.svg" alt="LLT Planner logo">
+
+        <nav class="flex gap-6">
+            <a class="hover:text-sage" href="index.html">Problem i rješenje</a>
+            <a class="hover:text-sage" href="kalkulator.html">Kalkulator</a>
+            <a class="hover:text-sage" href="mediji.html">Video i audio</a>
+        </nav>
+        </div>
+    </header>
+
+        <section id="kalkulator" class="max-w-3xl mx-auto px-6 py-12">
+            <h2 class="text-3xl font-bold mb-6">Kalkulator</h2>  
+
+            <div class="grid grid-cols-2 gap-4">
+            <div>
+                <label for="zaliha_sada" class="block text-sm font-semibold mb-1">Zaliha sada (kom)</label>
+                <input type="number" id="zaliha_sada" placeholder="48014" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            <div>
+                <label for="potrosnja" class="block text-sm font-semibold mb-1">Potrošnja (kom)</label>
+                <input type="number" id="potrosnja" placeholder="7193" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            <div>
+                <label for="sigurnosna" class="block text-sm font-semibold mb-1">Sigurnosna zaliha (kom)</label>
+                <input type="number" id="sigurnosna" placeholder="31145" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            <div>
+                <label for="put" class="block text-sm font-semibold mb-1">Na putu (kom)</label>
+                <input type="number" id="put" placeholder="107500" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            <div>
+                <label for="lt" class="block text-sm font-semibold mb-1">Lead time (tj.)</label>
+                <input type="number" id="lt" placeholder="28" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            <div>
+                <label for="pokrivenost" class="block text-sm font-semibold mb-1">Pokrivenost narudžbe (tj.)</label>
+                <input type="number" id="pokrivenost" placeholder="13" class="w-full border border-sage rounded-lg px-3 py-2">
+            </div>
+
+            </div>
+
+            <button id="izracunaj" class="mt-6 bg-teal text-white px-6 py-3 rounded-lg hover:bg-tamna">Izračunaj</button>
+            <div id="rezultat" class="mt-6"></div>
+
+        </section>
+
+    <footer class="text-center text-sm text-teal py-8">
+        <p>Saša Butina - Multimedijalni sustavi - 2026</p>
+    </footer>
+
+</body>
+</html>
