@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>LLT Planner – Video i audio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+          tailwind.config = {
+            theme: {
+              extend: {
+                colors: {
+                  tamna: '#1E3A3A',
+                  teal: '#3D7A70',
+                  sage: '#8DB9A8',
+                  svijetla: '#F7FAF8'
+                },
+                fontFamily: {
+                  sans: ['Inter', 'sans-serif']
+                }}}}
+    </script>
+
+</head>
+<body class="font-sans bg-svijetla text-tamna">
+    <header class="bg-tamna text-svijetla">
+        <div class="header flex items-center justify-between max-w-5xl mx-auto px-6 py-4">
+        <img class="logo h-8 w-8" src="slike/llt_planner.svg" alt="LLT Planner logo">
+
+        <nav class="flex gap-6">
+            <a class="hover:text-sage" href="index.html">Problem i rješenje</a>
+            <a class="hover:text-sage" href="kalkulator.html">Kalkulator</a>
+            <a class="hover:text-sage" href="mediji.html">Video i audio</a>
+        </nav>
+        </div>
+    </header>
+
+    <section id="video_audio" class="max-w-3xl mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold mb-6">Video i audio</h2>
+        <p class="mb-6 leading-relaxed">Ovo je video zapis koji sam napravio nekada davno, gdje sam video zapise i audio zapise koje sam sam snimio, pretvorio u youtube video. Koristio sam Sony Vegas Pro za video obradu, a Fruity loops za audio obradu zapisa. Za snimanje sam koristio gitaru, mikrofone i Pentax fotoaparat.</p>  
+        <iframe width="560" height="315" class="rounded-lg shadow" src="https://www.youtube.com/embed/tKNHrgi0y4U?si=LqnkQYxz4Bp0u5Tx" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+
+        <footer class="text-center text-sm text-teal py-8">
+        <p>Saša Butina - Multimedijalni sustavi - 2026</p>
+    </footer>
+
+</body>
+</html>
